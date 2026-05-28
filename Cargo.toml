@@ -1,0 +1,32 @@
+[package]
+name = "img-stitcher"
+version = "0.1.0"
+edition = "2021"
+description = "A Windows desktop image stitching tool built with egui"
+authors = ["img-stitcher"]
+
+[[bin]]
+name = "img-stitcher"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.28", default-features = false, features = ["default_fonts", "glow", "persistence"] }
+egui = "0.28"
+egui_extras = { version = "0.28", features = ["image"] }
+egui_dnd = "0.9"
+image = { version = "0.25", features = ["png", "jpeg", "bmp", "gif", "tiff", "webp"] }
+rfd = "0.14"
+natord = "1.0"
+rayon = "1.10"
+serde = { version = "1", features = ["derive"] }
+log = "0.4"
+env_logger = "0.11"
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
