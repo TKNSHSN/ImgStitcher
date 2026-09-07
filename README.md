@@ -34,15 +34,6 @@
 
 ---
 
-## 📷 截图
-
-（可放置以下截图）
-
-- `docs/screenshot-vertical.png` — 上下拼接 + 居中对齐
-- `docs/screenshot-horizontal.png` — 左右拼接 + 自动等高
-- `docs/screenshot-canvas.png` — 画布模式 + 吸附辅助线
-
----
 
 ## 🚀 快速开始
 
